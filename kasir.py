@@ -1,3 +1,4 @@
+# Version 1.01.01 Local
 #KASIR ZANS
 import datetime
 import random
